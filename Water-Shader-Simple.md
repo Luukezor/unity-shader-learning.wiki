@@ -9,7 +9,9 @@ In the future I would also like to recalculate the normals of the altered vertic
 Here is how it looks: 
 ![](https://github.com/Luukezor/unity-shader-learning/blob/master/Screenshots/waterShaderScreenshot01.PNG?raw=true)
 
+And the Material Setup:
 
+![](https://github.com/Luukezor/unity-shader-learning/blob/master/Screenshots/waterShaderScreenshot02.PNG?raw=true)
 
 
 
